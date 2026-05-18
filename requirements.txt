@@ -1,0 +1,8 @@
+playwright>=1.47.0
+beautifulsoup4>=4.12.3
+lxml>=5.2.2
+deep-translator>=1.11.4
+sentence-transformers>=2.7.0
+scikit-learn>=1.4.0
+numpy>=1.26.0
+torch>=2.2.0
