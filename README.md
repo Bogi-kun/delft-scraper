@@ -1,5 +1,7 @@
 # Delft Communities Scraper
 
+> **Note:** Code in this repository was used to build [Bonfire](https://github.com/SainHT/Bonfire), our submission for EurHackNL 2026 Buildathon.
+
 Scrapes community, hobby, and activity data from Delft-based sites
 (`delftsekaart.nl` and `vak-delft.nl`) using Playwright + BeautifulSoup,
 maps the results to a strict JSON schema, translates Dutch fields to
